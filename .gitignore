@@ -1,0 +1,23 @@
+# Compilados
+/build/
+*.exe
+*.obj
+*.o
+*.dll
+*.pdb
+*.ilk
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Outros
+*.log
+*.user
+*.suo
+*.vcxproj*
+*.opensdf
+*.sdf
+*.ipch
